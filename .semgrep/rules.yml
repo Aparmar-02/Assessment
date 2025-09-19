@@ -1,0 +1,11 @@
+rules:
+  - id: no-hardcoded-secrets
+    patterns:
+      - pattern: "process.env.$SECRET"
+    message: "Avoid referencing sensitive secrets directly; use a secrets manager."
+    severity: ERROR
+
+  - id: insecure-eval
+    pattern: "eval(...)"
+    message: "Avoid eval()."
+    severity: WARNING

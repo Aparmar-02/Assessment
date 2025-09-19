@@ -1,0 +1,22 @@
+{
+  "name": "secure-node-mongo-demo",
+  "version": "1.0.0",
+  "description": "Demo Node.js + Express + MongoDB with Docker hardening and CI security gates",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "lint": "echo \"Run semgrep or eslint in CI\"",
+    "test": "echo \"No tests configured. Add tests for CI.\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "mongoose": "^7.6.0",
+    "morgan": "^1.10.0"
+  }
+}

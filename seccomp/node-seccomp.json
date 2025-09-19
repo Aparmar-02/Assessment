@@ -1,0 +1,28 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "archMap": [],
+  "syscalls": [
+    {
+      "names": [
+        "read",
+        "write",
+        "exit",
+        "futex",
+        "openat",
+        "close",
+        "recvfrom",
+        "sendto",
+        "brk",
+        "mmap",
+        "munmap",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "clone",
+        "execve",
+        "arch_prctl"
+      ],
+      "action": "SCMP_ACT_ALLOW",
+      "args": []
+    }
+  ]
+}
